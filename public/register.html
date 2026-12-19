@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Create a Human Care Foundation community account.">
+  <title>Create an account | Human Care Foundation</title>
+  <link rel="icon" href="brand-mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="stylesheet.css">
+</head>
+<body>
+  <main class="auth-page">
+    <div class="auth-shell">
+      <aside class="auth-aside">
+        <a class="brand" href="index.html"><img class="brand-mark" src="brand-mark.svg" alt=""><span>Human Care <b>Foundation</b></span></a>
+        <div class="auth-aside-copy"><h1>Care grows <em>together.</em></h1><p>Join a community working toward a healthier, more hopeful future.</p></div>
+        <p class="auth-aside-foot">Care, dignity, and opportunity for all.</p>
+      </aside>
+      <form class="auth-card" data-auth-form="register" action="/api/auth/register" method="post">
+        <a class="auth-back" href="index.html">← Back to home</a>
+        <p class="eyebrow"><span></span> Join the community</p>
+        <h2>Create account</h2>
+        <p class="auth-intro">Accounts are for community members. Administrator access is granted separately.</p>
+        <label for="register-name">Your name</label>
+        <input id="register-name" name="name" type="text" autocomplete="name" maxlength="120" required>
+        <label for="register-email">Email address</label>
+        <input id="register-email" name="email" type="email" autocomplete="email" maxlength="254" required>
+        <label for="register-password">Password</label>
+        <input id="register-password" name="password" type="password" autocomplete="new-password" minlength="12" maxlength="72" required>
+        <label for="register-confirm">Confirm password</label>
+        <input id="register-confirm" name="confirmPassword" type="password" autocomplete="new-password" minlength="12" maxlength="72" required>
+        <button type="submit" class="button button-dark">Create account <span aria-hidden="true">↗</span></button>
+        <p class="form-notice auth-status" data-auth-status role="status" aria-live="polite"></p>
+        <p class="auth-switch">Already registered? <a href="login.html">Sign in</a></p>
+      </form>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

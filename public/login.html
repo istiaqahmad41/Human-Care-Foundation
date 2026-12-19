@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Sign in to your Human Care Foundation account.">
+  <title>Sign in | Human Care Foundation</title>
+  <link rel="icon" href="brand-mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="stylesheet.css">
+</head>
+<body>
+  <main class="auth-page">
+    <div class="auth-shell">
+      <aside class="auth-aside">
+        <a class="brand" href="index.html"><img class="brand-mark" src="brand-mark.svg" alt=""><span>Human Care <b>Foundation</b></span></a>
+        <div class="auth-aside-copy"><h1>Welcome <em>back.</em></h1><p>Thank you for being part of a community that cares.</p></div>
+        <p class="auth-aside-foot">Care, dignity, and opportunity for all.</p>
+      </aside>
+      <form class="auth-card" data-auth-form="login" action="/api/auth/login" method="post">
+        <a class="auth-back" href="index.html">← Back to home</a>
+        <p class="eyebrow"><span></span> Member access</p>
+        <h2>Sign in</h2>
+        <p class="auth-intro">Use your account details to continue.</p>
+        <label for="login-email">Email address</label>
+        <input id="login-email" name="email" type="email" autocomplete="email" maxlength="254" required>
+        <label for="login-password">Password</label>
+        <input id="login-password" name="password" type="password" autocomplete="current-password" required>
+        <button type="submit" class="button button-dark">Sign in <span aria-hidden="true">↗</span></button>
+        <p class="form-notice auth-status" data-auth-status role="status" aria-live="polite"></p>
+        <p class="auth-switch">New here? <a href="register.html">Create an account</a></p>
+      </form>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

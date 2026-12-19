@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Human Care Foundation administrator inbox.">
+  <title>Admin inbox | Human Care Foundation</title>
+  <link rel="icon" href="brand-mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="stylesheet.css">
+</head>
+<body data-account-page="admin">
+  <div class="dashboard-page">
+    <header class="dashboard-header"><a class="brand" href="index.html"><img class="brand-mark" src="brand-mark.svg" alt=""><span>Human Care <b>Foundation</b></span></a><button type="button" class="button button-dark" data-logout>Sign out <span aria-hidden="true">↗</span></button></header>
+    <main class="dashboard-main">
+      <section class="dashboard-card admin-card">
+        <div class="dashboard-welcome"><p class="eyebrow"><span></span> Administrator</p><h1>Welcome,<br><em data-user-name>...</em></h1><p>Review messages sent through the foundation contact form. The inbox displays the latest 100 submissions.</p><p class="form-notice" data-account-status role="status" aria-live="polite">Loading messages…</p></div>
+        <aside class="dashboard-aside"><p class="eyebrow eyebrow-light"><span></span> Administrator access</p><h2>Handle every message with care.</h2><p>Contact details and message contents are private. Only administrator accounts can access this inbox.</p><a href="Program.html" class="button button-outline">View programs <span aria-hidden="true">↗</span></a></aside>
+      </section>
+      <section class="admin-inbox" aria-labelledby="inbox-title">
+        <div class="section-heading"><div><p class="eyebrow"><span></span> Contact submissions</p><h2 id="inbox-title">Inbox</h2></div></div>
+        <div class="message-list" id="messages-list" aria-live="polite"></div>
+      </section>
+    </main>
+    <footer class="dashboard-footer">© 2026 Human Care Foundation</footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

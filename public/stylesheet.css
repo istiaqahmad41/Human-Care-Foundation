@@ -19,6 +19,8 @@
 .auth-card input, .auth-card select { width: 100%; min-height: 47px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 2px; color: var(--ink); background: var(--paper); }
 .auth-card input:focus, .auth-card select:focus { outline: 2px solid #9bbd78; outline-offset: 1px; }
 .auth-card .button { width: 100%; margin-top: 21px; }
+.auth-card .button:disabled, .dashboard-header .button:disabled { opacity: .65; cursor: wait; }
+.auth-status:empty { display: none; }
 .auth-switch { margin: 21px 0 0; color: var(--muted); font-size: 12px; text-align: center; }
 .auth-switch a { font-weight: 700; }
 .error-msg { display: block; margin: 12px 0; padding: 10px 12px; border-left: 3px solid #a34a3d; color: #77382f; background: #faeeeb; font-size: 12px; }
@@ -41,6 +43,17 @@
 .dashboard-links .button-outline:hover { background: rgba(255,255,255,.1); }
 .dashboard-note { margin: 22px 0 0; font-size: 11px !important; }
 .dashboard-footer { padding-block: 20px; color: var(--muted); font-size: 11px; text-align: center; }
+.admin-inbox { margin-top: 58px; }
+.admin-inbox .section-heading { margin-bottom: 25px; }
+.admin-inbox .section-heading h2 { margin: 0; }
+.message-list { display: grid; gap: 14px; }
+.message-card { padding: 22px 24px; border: 1px solid var(--line); background: var(--paper); }
+.message-card-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 18px; }
+.message-card-heading h3 { margin: 0; font-family: var(--serif); font-size: 21px; font-weight: 500; }
+.message-card-heading time, .message-email { color: var(--muted); font-size: 12px; }
+.message-email:hover { color: var(--green); }
+.message-topic { margin: 13px 0 7px; color: var(--green); font-size: 10px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; }
+.message-body { margin: 0; color: var(--ink); font-size: 14px; white-space: pre-wrap; overflow-wrap: anywhere; }
 
 @media (max-width: 680px) {
   .auth-shell { grid-template-columns: 1fr; }
@@ -54,4 +67,6 @@
   .dashboard-main { padding-block: 35px; }
   .dashboard-card { grid-template-columns: 1fr; }
   .dashboard-aside { padding: 30px; }
+  .message-card { padding: 18px; }
+  .message-card-heading { align-items: flex-start; flex-direction: column; gap: 4px; }
 }
