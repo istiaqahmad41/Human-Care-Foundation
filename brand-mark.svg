@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">Human Care Foundation emblem</title>
+  <circle cx="32" cy="32" r="31" fill="#245c45"/>
+  <path d="M32 36.8s-11.8-7.4-11.8-14.1c0-5.8 7-7.6 11.8-1.7 4.8-5.9 11.8-4.1 11.8 1.7 0 6.7-11.8 14.1-11.8 14.1Z" fill="#d7ed9f"/>
+  <path d="M12.5 35c4.1-2.6 8.1-2.5 12.1.2l7.4 4.9 7.4-4.9c4-2.7 8-2.8 12.1-.2M13.8 38c4.3 6.6 10 10.4 18.2 11.9C40.2 48.4 45.9 44.6 50.2 38" fill="none" stroke="#fffefa" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.8"/>
+</svg>

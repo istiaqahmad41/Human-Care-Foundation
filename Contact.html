@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Contact Human Care Foundation about our programs, volunteering, and partnerships.">
+  <title>Contact | Human Care Foundation</title>
+  <link rel="icon" href="brand-mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="gamma.css">
+</head>
+<body>
+  <header class="site-header"><nav class="navigation page-shell" aria-label="Main navigation">
+    <a class="brand" href="index.html" aria-label="Human Care Foundation home"><img class="brand-mark" src="brand-mark.svg" alt=""><span>Human Care <b>Foundation</b></span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu"><span class="sr-only">Toggle navigation</span><span></span><span></span><span></span></button>
+    <div class="nav-menu" id="site-menu"><a class="nav-link" href="index.html">Home</a><a class="nav-link" href="About.html">About</a><a class="nav-link" href="Program.html">Our work</a><a class="nav-link" href="Contact.html" aria-current="page">Contact</a><a class="button button-small" href="pay.html">Give today <span aria-hidden="true">↗</span></a></div>
+  </nav></header>
+  <main>
+    <section class="page-hero contact-hero"><div class="page-shell page-hero-content"><p class="eyebrow eyebrow-light"><span></span> Let's connect</p><h1>Good things start<br><em>with a hello.</em></h1><p>Have a question, an idea, or want to get involved? We would love to hear from you.</p></div></section>
+    <section class="section-pad"><div class="page-shell contact-layout">
+      <div class="contact-copy"><p class="eyebrow"><span></span> Get in touch</p><h2>Let's make<br><em>care happen.</em></h2><p>Reach out about our community programs, volunteering, or working together. We will be glad to hear from you.</p><div class="contact-detail"><span class="detail-icon" aria-hidden="true">@</span><div><h3>Email us</h3><a href="mailto:hello@humancarefoundation.org">hello@humancarefoundation.org</a></div></div><div class="contact-detail"><span class="detail-icon" aria-hidden="true">↗</span><div><h3>Explore our work</h3><a href="Program.html">See our current focus areas</a></div></div><p class="contact-note">Our team will respond as soon as possible.</p></div>
+      <form class="contact-form" id="contact-form" action="contact_submit.php" method="post">
+        <h2>Send us a message</h2>
+        <p>Tell us a little about what brings you here.</p>
+        <label for="contact-name">Your name</label><input id="contact-name" name="name" type="text" autocomplete="name" maxlength="120" required>
+        <label for="contact-email">Email address</label><input id="contact-email" name="email" type="email" autocomplete="email" maxlength="254" required>
+        <label for="contact-topic">What would you like to talk about?</label><select id="contact-topic" name="topic" required><option value="" selected disabled>Choose a topic</option><option>Our programs</option><option>Volunteering</option><option>Partnerships</option><option>Something else</option></select>
+        <label for="contact-message">Your message</label><textarea id="contact-message" name="message" rows="5" maxlength="10000" required></textarea>
+        <div class="form-trap" aria-hidden="true" hidden><label for="company-website">Leave this field empty</label><input id="company-website" name="company_website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true"></div>
+        <button class="button button-dark" type="submit">Send message <span aria-hidden="true">↗</span></button>
+        <p class="form-notice" data-form-notice role="status" aria-live="polite">Your message will be stored so our team can respond. Please do not include sensitive information.</p>
+      </form>
+    </div></section>
+  </main>
+  <footer class="site-footer"><div class="page-shell footer-grid"><div class="footer-about"><a class="brand brand-footer" href="index.html"><img class="brand-mark" src="brand-mark.svg" alt=""><span>Human Care <b>Foundation</b></span></a><p>Working together for healthier, more hopeful communities.</p></div><div><h2 class="footer-title">Explore</h2><a href="About.html">About us</a><a href="Program.html">Our work</a><a href="Contact.html">Contact</a></div><div><h2 class="footer-title">Get involved</h2><a href="pay.html">Make a contribution</a><a href="Contact.html">Volunteer with us</a><a href="Contact.html">Get in touch</a></div><div><h2 class="footer-title">Say hello</h2><a href="mailto:hello@humancarefoundation.org">hello@humancarefoundation.org</a><p>For partnership and community enquiries</p></div></div><div class="page-shell footer-bottom"><span>© 2026 Human Care Foundation</span><span>Care, dignity, and opportunity for all.</span></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
